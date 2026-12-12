@@ -2,10 +2,17 @@
 
 # Porsche Website
 
-My first static website and my first project on GitHub. I built this Porsche-themed page while learning HTML and CSS. It presents the 911 GT3 RS, 911 Turbo, Cayman GT4 RS, and 918 Spyder.
+First professional static website made by me (**MrHassaanX**) and my team (**MrZayidKhan**, **Legend-Codes**, and **MdUmairZ**). Built with HTML and CSS, this Porsche-themed showcase presents the GT3 RS, Turbo, Cayman GT4 RS, and 918 Spyder.
+
+> **Note:** While I have previously created personal websites on my own, this marks my first website built collaboratively as part of a team.
 
 ## Open the site
 
 Download or clone this repository and open [`index.html`](index.html) in a browser. The page uses [`styles.css`](styles.css) and requires no build tools. Keep the media and font folders alongside the HTML and CSS.
 
-Built by **Mohammed Zayid Khan** as a personal frontend practice project.
+## Team
+
+* **MrHassaanX**
+* **MrZayidKhan**
+* **Legend-Codes**
+* **MdUmairZ**
