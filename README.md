@@ -1,6 +1,8 @@
-![Porsche Website animated project header](docs/assets/readme-header.svg)
+![Porsche model showcase with a red sports-car illustration](docs/assets/readme-header.svg)
 
 # Porsche Website
+
+[**Live Demo ↗**](https://mrhassaanx.github.io/Porsche-Website/)
 
 First professional static website made by me (**MrHassaanX**) and my team (**MrZayidKhan**, **Legend-Codes**, and **MdUmairZ**). Built with HTML and CSS, this Porsche-themed showcase presents the GT3 RS, Turbo, Cayman GT4 RS, and 918 Spyder.
 
