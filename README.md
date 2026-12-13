@@ -1,4 +1,4 @@
-![Porsche model showcase with a red sports-car illustration](docs/assets/readme-header.svg)
+[![Porsche model showcase with a red sports-car illustration](https://raw.githubusercontent.com/MrHassaanX/Porsche-Website/fccf4f465c9ca494349f80aaa211cde1fe79c8e4/docs/assets/readme-header.svg)](docs/assets/readme-header.svg)
 
 # Porsche Website
 
