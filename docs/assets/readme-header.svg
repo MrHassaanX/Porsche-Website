@@ -1,21 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-labelledby="title desc">
-  <title id="title">Porsche Website</title>
-  <desc id="desc">My first static website. A pulse connects three labeled points.</desc>
-  <style>
-    .pulse { offset-path: path('M 704 58 L 810 120 L 916 58'); animation: travel 4s ease-in-out infinite alternate; }
-    @keyframes travel { from { offset-distance: 0%; } to { offset-distance: 100%; } }
-    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
-  </style>
-  <rect width="1000" height="230" rx="20" fill="#25151D"/>
-  <path d="M48 49h74" stroke="#FF8A91" stroke-width="4" stroke-linecap="round"/>
-  <text x="48" y="113" fill="#FFF" font-family="system-ui,sans-serif" font-size="47" font-weight="750">Porsche Website</text>
-  <text x="50" y="155" fill="#FF8A91" font-family="system-ui,sans-serif" font-size="21">My first static website</text>
-  <path d="M704 58l106 62 106-62" fill="none" stroke="#FF8A91" stroke-opacity=".45" stroke-width="2"/>
-  <circle cx="704" cy="58" r="8" fill="#25151D" stroke="#FF8A91" stroke-width="2"/>
-  <text x="704" y="95" fill="#FFF" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">HTML</text>
-  <circle cx="810" cy="120" r="8" fill="#25151D" stroke="#FF8A91" stroke-width="2"/>
-  <text x="810" y="157" fill="#FFF" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">CSS</text>
-  <circle cx="916" cy="58" r="8" fill="#25151D" stroke="#FF8A91" stroke-width="2"/>
-  <text x="916" y="95" fill="#FFF" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">First GitHub project</text>
-  <circle class="pulse" r="5" fill="#FF8A91"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Porsche Model Showcase</title>
+  <desc id="description">A red sports-car silhouette beside the Porsche showcase title and four featured models.</desc>
+  <defs>
+    <linearGradient id="background" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101117"/>
+      <stop offset="1" stop-color="#26161e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="906" cy="171" r="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8f2339" stop-opacity=".57"/>
+      <stop offset="1" stop-color="#8f2339" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="873" y1="103" x2="873" y2="246" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff6b72"/>
+      <stop offset=".48" stop-color="#d83448"/>
+      <stop offset="1" stop-color="#71172b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="822" y1="110" x2="881" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67333e"/>
+      <stop offset="1" stop-color="#17141d"/>
+    </linearGradient>
+    <g id="wheel">
+      <circle r="29" fill="#0e0f14" stroke="#382832" stroke-width="3"/>
+      <circle r="20" fill="#171921" stroke="#bbb0b7" stroke-width="2"/>
+      <path d="M0-16V16M-15-5 15 5M-9 13 9-13M-9-13 9 13M-15 5 15-5" stroke="#8f8490" stroke-width="2" stroke-linecap="round"/>
+      <circle r="4" fill="#dfd4db"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="24" fill="url(#background)" stroke="#46313b" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="23" fill="url(#glow)"/>
+  <path d="M736 66H1137M692 77H1110M766 270H1141M633 283H1066" fill="none" stroke="#e56c7e" stroke-opacity=".16"/>
+  <path d="M57 69H108" stroke="#ff707b" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="150" font-size="80" font-weight="700" letter-spacing="-3" fill="#fff7f7">Porsche</text>
+    <text x="58" y="192" font-size="24" font-weight="700" letter-spacing="5" fill="#ff989e">MODEL SHOWCASE</text>
+    <text x="58" y="236" font-size="19" fill="#e7d8de">GT3 RS · 911 Turbo · Cayman GT4 RS · 918 Spyder</text>
+  </g>
+  <ellipse cx="887" cy="256" rx="259" ry="12" fill="#0c0b10" opacity=".7"/>
+  <path d="M646 180 654 151 670 151 667 174M629 148H707L702 155H625Z" fill="#a2293d" stroke="#ef6c76" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M621 216C621 200 630 188 647 182L704 165C741 149 756 125 793 112C819 103 855 101 886 107C919 113 951 134 976 151L1057 165C1091 171 1121 187 1137 201L1146 219Q1151 234 1133 237L1067 241C1066 213 1051 196 1028 196C1004 196 989 212 988 241H787C786 213 770 196 747 196C723 196 708 212 707 240L648 235Q621 232 621 216Z" fill="url(#body)" stroke="#ff8a91" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M730 163C754 145 768 128 800 118C826 111 856 110 882 115C909 121 938 137 958 151L952 160Z" fill="url(#glass)" stroke="#ff8a91" stroke-width="1.5"/>
+  <path d="M846 111 849 161M937 141 925 162" stroke="#b1384c" stroke-width="4"/>
+  <path d="M643 188C727 166 833 174 969 165C1034 161 1090 176 1120 193" fill="none" stroke="#ffc1bd" stroke-opacity=".82" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M795 229H978M858 189H879" fill="none" stroke="#69182e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1082 181Q1110 184 1127 198L1112 201Z" fill="#ffe0bf"/>
+  <path d="M627 199 661 191 654 201 623 206Z" fill="#ffabb0"/>
+  <use href="#wheel" x="747" y="228"/>
+  <use href="#wheel" x="1028" y="228"/>
 </svg>
